@@ -1,1 +1,2 @@
-Welcome to the boloo-im-server wiki!
+### 我们大菠萝团队想为开源世界做一些贡献
+#### 现在我们首先想贡献一个IM系统，与开源世界共同成长
